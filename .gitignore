@@ -1,0 +1,19 @@
+# Roots of dependencies (do not push node_modules)
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Local environment variables containing private secrets (never push .env!)
+.env
+server/.env
+
+# Production build outputs
+client/dist/
+dist/
+
+# OS and Editor configs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
